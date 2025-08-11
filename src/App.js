@@ -137,6 +137,7 @@ const App = () => {
     };
 
     const apiKey = "AIzaSyBVO5iORfjBWVNgJERNyKyvXWyIwLRCvKg";
+    
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
 
     try {
